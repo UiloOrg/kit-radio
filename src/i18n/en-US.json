@@ -1,0 +1,14 @@
+{
+  "meta.title": "Radio",
+  "meta.description": "A single radio option.",
+  "props.modelValue": "Current value.",
+  "props.value": "Value of this option.",
+  "props.label": "Visible label.",
+  "props.name": "Native name.",
+  "props.disabled": "Whether disabled.",
+  "props.id": "Native id.",
+  "events.update:modelValue": "Emitted when selected.",
+  "events.change": "Emitted after selection changes.",
+  "slots.default": "Label content.",
+  "examples.BasicDemo": "Basic usage"
+}
