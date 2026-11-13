@@ -40,21 +40,21 @@ const value = ref('a');
 
 ### Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `modelValue?` | `string | number | boolean` | `—` | Current value. |
-| `value` | `string | number | boolean` | `—` | Value of this option. |
-| `label?` | `string` | `—` | Visible label. |
-| `name?` | `string` | `—` | Native name. |
-| `disabled?` | `boolean` | `false` | Whether disabled. |
-| `id?` | `string` | `—` | Native id. |
+| Prop          | Type      | Default | Description       |
+| ------------- | --------- | ------- | ----------------- |
+| `modelValue?` | `string   | number  | boolean`          | `—` | Current value.        |
+| `value`       | `string   | number  | boolean`          | `—` | Value of this option. |
+| `label?`      | `string`  | `—`     | Visible label.    |
+| `name?`       | `string`  | `—`     | Native name.      |
+| `disabled?`   | `boolean` | `false` | Whether disabled. |
+| `id?`         | `string`  | `—`     | Native id.        |
 
 ### Events
 
-| Event | Payload | Description |
-| --- | --- | --- |
-| `update:modelValue` | `[value: string | number | boolean]` | Emitted when selected. |
-| `change` | `[value: string | number | boolean]` | Emitted after selection changes. |
+| Event               | Payload         | Description |
+| ------------------- | --------------- | ----------- |
+| `update:modelValue` | `[value: string | number      | boolean]` | Emitted when selected.           |
+| `change`            | `[value: string | number      | boolean]` | Emitted after selection changes. |
 
 ## Examples
 

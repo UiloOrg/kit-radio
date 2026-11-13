@@ -68,7 +68,7 @@ const onChange = (): void => {
 
 .u-radio.is-checked .u-radio__dot {
   border-color: var(--uilo-color-action-primary);
-  box-shadow: inset 0 0 0 4px var(--uilo-color-action-primary);
+  box-shadow: var(--uilo-shadow-inset-ring);
 }
 
 .u-radio__input:focus-visible + .u-radio__dot {
