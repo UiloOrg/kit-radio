@@ -7,6 +7,17 @@ const value = ref('a');
 </script>
 
 <template>
-  <URadio v-model="value" value="a" label="选项 A" />
-  <URadio v-model="value" value="b" label="选项 B" />
+  <div class="radio-demo">
+    <URadio v-model="value" value="a" label="选项 A" />
+    <URadio v-model="value" value="b" label="选项 B" />
+  </div>
 </template>
+
+<style scoped>
+.radio-demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--uilo-space-6);
+}
+</style>
