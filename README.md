@@ -1,22 +1,22 @@
-# URadio 单选框
+# URadio Radio
 
-简体中文 | [English](https://github.com/UiloOrg/kit-radio/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-radio/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-单个单选项。
+A single radio option.
 
-- 分类：表单
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
+- Category：Form
+- Since：0.1.0
+- Repository：[UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-radio
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -29,8 +29,8 @@ const value = ref('a');
 
 <template>
   <div class="radio-demo">
-    <URadio v-model="value" value="a" label="选项 A" />
-    <URadio v-model="value" value="b" label="选项 B" />
+    <URadio v-model="value" value="a" label="Option A" />
+    <URadio v-model="value" value="b" label="Option B" />
   </div>
 </template>
 
@@ -44,26 +44,26 @@ const value = ref('a');
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
+- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
-### 属性
+### Props
 
-| 属性          | 类型                          | 默认值  | 说明         |
-| ------------- | ----------------------------- | ------- | ------------ |
-| `modelValue?` | `string \| number \| boolean` | `—`     | 当前选中值。 |
-| `value`       | `string \| number \| boolean` | `—`     | 本项的值。   |
-| `label?`      | `string`                      | `—`     | 可见标签。   |
-| `name?`       | `string`                      | `—`     | 原生 name。  |
-| `disabled?`   | `boolean`                     | `false` | 是否禁用。   |
-| `id?`         | `string`                      | `—`     | 原生 id。    |
+| Prop          | Type                          | Default | Description           |
+| ------------- | ----------------------------- | ------- | --------------------- |
+| `modelValue?` | `string \| number \| boolean` | `—`     | Current value.        |
+| `value`       | `string \| number \| boolean` | `—`     | Value of this option. |
+| `label?`      | `string`                      | `—`     | Visible label.        |
+| `name?`       | `string`                      | `—`     | Native name.          |
+| `disabled?`   | `boolean`                     | `false` | Whether disabled.     |
+| `id?`         | `string`                      | `—`     | Native id.            |
 
-### 事件
+### Events
 
-| 事件                | 参数                                   | 说明               |
-| ------------------- | -------------------------------------- | ------------------ |
-| `update:modelValue` | `[value: string \| number \| boolean]` | 选中值变化。       |
-| `change`            | `[value: string \| number \| boolean]` | 选中值变化后触发。 |
+| Event               | Payload                                | Description                      |
+| ------------------- | -------------------------------------- | -------------------------------- |
+| `update:modelValue` | `[value: string \| number \| boolean]` | Emitted when selected.           |
+| `change`            | `[value: string \| number \| boolean]` | Emitted after selection changes. |
