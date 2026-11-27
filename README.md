@@ -9,6 +9,7 @@ A single radio option.
 - Category：Form
 - Since：0.1.0
 - Repository：[UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
+- Documentation：[uilo.dev/components/radio](https://uilo.dev/components/radio)
 
 ## Install
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-radio
 ```
 
 ## Usage
+
+```ts
+import { URadio } from '@uilo/kit-radio';
+```
+
+## Examples
 
 ```vue
 <script setup lang="ts">
@@ -43,10 +50,6 @@ const value = ref('a');
 }
 </style>
 ```
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 

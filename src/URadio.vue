@@ -5,7 +5,10 @@ export interface Props {
   modelValue?: string | number | boolean;
   /** 本项的值。 */
   value: string | number | boolean;
-  /** 可见标签。 */
+  /**
+   * 可见标签。
+   * @en Visible label.
+   */
   label?: string;
   /** 原生 name。 */
   name?: string;

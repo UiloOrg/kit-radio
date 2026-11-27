@@ -9,6 +9,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
+- 文档：[uilo.dev/zh-CN/components/radio](https://uilo.dev/zh-CN/components/radio)
 
 ## 安装
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-radio
 ```
 
 ## 使用
+
+```ts
+import { URadio } from '@uilo/kit-radio';
+```
+
+## 示例
 
 ```vue
 <script setup lang="ts">
@@ -43,10 +50,6 @@ const value = ref('a');
 }
 </style>
 ```
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
 
 ## API
 
