@@ -1,14 +1,23 @@
 {
   "meta.title": "Radio",
-  "meta.description": "A single radio option.",
-  "props.modelValue": "Current value.",
+  "meta.description": "A single radio option with controlled and uncontrolled state, readonly, required, sizes and button appearance.",
+  "props.modelValue": "Current selected value; controlled when provided.",
+  "props.defaultChecked": "Initial checked state when uncontrolled.",
   "props.value": "Value of this option.",
   "props.label": "Visible label.",
   "props.name": "Native name.",
   "props.disabled": "Whether disabled.",
+  "props.readonly": "Whether readonly; focusable but not changeable.",
+  "props.required": "Whether the native input is required.",
   "props.id": "Native id.",
+  "props.ariaLabel": "Accessible name for screen readers when there is no visible label.",
+  "props.size": "Size.",
+  "props.variant": "Appearance.",
   "events.update:modelValue": "Emitted when selected.",
   "events.change": "Emitted after selection changes.",
   "slots.default": "Label content.",
-  "examples.BasicDemo": "Basic usage"
+  "examples.BasicDemo": "Basic usage",
+  "examples.StatesDemo": "States",
+  "examples.SizesDemo": "Sizes",
+  "examples.VariantsDemo": "Variants"
 }

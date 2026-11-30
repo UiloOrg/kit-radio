@@ -1,4 +1,8 @@
 {
   "meta.title": "单选框",
-  "meta.description": "单个单选项。"
+  "meta.description": "单个单选项，支持受控与非受控、只读、必填、尺寸与按钮外观。",
+  "examples.BasicDemo": "基础用法",
+  "examples.StatesDemo": "状态",
+  "examples.SizesDemo": "尺寸",
+  "examples.VariantsDemo": "外观"
 }

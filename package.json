@@ -81,6 +81,12 @@
   },
   "uilo": {
     "name": "URadio",
-    "since": "0.1.0"
+    "since": "0.1.0",
+    "examplesOrder": [
+      "BasicDemo",
+      "StatesDemo",
+      "SizesDemo",
+      "VariantsDemo"
+    ]
   }
 }
