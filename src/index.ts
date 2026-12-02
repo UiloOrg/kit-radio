@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as URadio } from './URadio.vue';
 export type {
   Props as RadioProps,

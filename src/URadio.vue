@@ -111,9 +111,10 @@ export interface Expose {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps, useComponentSize } from '@uilo/kit-config';
 import { computed, ref } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   modelValue: undefined,
   defaultChecked: false,
   label: '',
@@ -125,6 +126,8 @@ const props = withDefaults(defineProps<Props>(), {
   variant: 'default',
 });
 const emit = defineEmits<Emits>();
+const props = useComponentProps('URadio', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'], 'URadio');
 defineSlots<Slots>();
 
 const root = ref<HTMLElement>();
@@ -156,7 +159,7 @@ defineExpose({ root, input, focus, blur });
     ref="root"
     class="u-radio"
     :class="[
-      `u-radio--${size}`,
+      `u-radio--${resolvedSize}`,
       `u-radio--${variant}`,
       { 'is-disabled': disabled, 'is-readonly': readonly, 'is-checked': checked },
     ]"

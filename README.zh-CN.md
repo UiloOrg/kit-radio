@@ -268,13 +268,13 @@ const buttonValue = ref('a');
 | `modelValue?`     | `RadioValue`            | `—`         | 当前选中值；传入时受控。           |
 | `defaultChecked?` | `boolean`               | `false`     | 非受控时的初始选中状态。           |
 | `value`           | `RadioValue`            | `—`         | 本项的值。                         |
-| `label?`          | `string`                | `—`         | 可见标签。                         |
+| `label?`          | `string`                | `''`        | 可见标签。                         |
 | `name?`           | `string`                | `—`         | 原生 name。                        |
 | `disabled?`       | `boolean`               | `false`     | 是否禁用。                         |
 | `readonly?`       | `boolean`               | `false`     | 是否只读；可聚焦但不可更改。       |
 | `required?`       | `boolean`               | `false`     | 原生 required。                    |
 | `id?`             | `string`                | `—`         | 原生 id。                          |
-| `ariaLabel?`      | `string`                | `—`         | 无可见标签时的屏幕阅读器名称。     |
+| `ariaLabel?`      | `string`                | `''`        | 无可见标签时的屏幕阅读器名称。     |
 | `size?`           | `'sm' \| 'md' \| 'lg'`  | `'md'`      | 尺寸。                             |
 | `variant?`        | `'default' \| 'button'` | `'default'` | 外观；按钮样式适合紧凑的互斥选择。 |
 

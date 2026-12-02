@@ -268,13 +268,13 @@ const buttonValue = ref('a');
 | `modelValue?`     | `RadioValue`            | `—`         | Current selected value; controlled when provided.                  |
 | `defaultChecked?` | `boolean`               | `false`     | Initial checked state when uncontrolled.                           |
 | `value`           | `RadioValue`            | `—`         | Value of this option.                                              |
-| `label?`          | `string`                | `—`         | Visible label.                                                     |
+| `label?`          | `string`                | `''`        | Visible label.                                                     |
 | `name?`           | `string`                | `—`         | Native name.                                                       |
 | `disabled?`       | `boolean`               | `false`     | Whether disabled.                                                  |
 | `readonly?`       | `boolean`               | `false`     | Whether readonly; focusable but not changeable.                    |
 | `required?`       | `boolean`               | `false`     | Whether the native input is required.                              |
 | `id?`             | `string`                | `—`         | Native id.                                                         |
-| `ariaLabel?`      | `string`                | `—`         | Accessible name for screen readers when there is no visible label. |
+| `ariaLabel?`      | `string`                | `''`        | Accessible name for screen readers when there is no visible label. |
 | `size?`           | `'sm' \| 'md' \| 'lg'`  | `'md'`      | Size.                                                              |
 | `variant?`        | `'default' \| 'button'` | `'default'` | Appearance.                                                        |
 
