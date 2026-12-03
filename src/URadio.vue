@@ -190,7 +190,7 @@ defineExpose({ root, input, focus, blur });
   position: relative;
   display: inline-flex;
   align-items: center;
-  min-height: var(--uilo-control-height-md);
+  min-height: max(var(--uilo-control-height-md), var(--uilo-control-height-touch-min));
   gap: var(--uilo-space-2);
   color: var(--uilo-color-text-primary);
   font-family: var(--uilo-font-sans);
@@ -209,7 +209,7 @@ defineExpose({ root, input, focus, blur });
 }
 
 .u-radio--sm {
-  min-height: var(--uilo-control-height-sm);
+  min-height: max(var(--uilo-control-height-sm), var(--uilo-control-height-touch-min));
   gap: var(--uilo-space-1);
   font-size: var(--uilo-font-size-12);
 }
@@ -220,7 +220,7 @@ defineExpose({ root, input, focus, blur });
 }
 
 .u-radio--lg {
-  min-height: var(--uilo-control-height-lg);
+  min-height: max(var(--uilo-control-height-lg), var(--uilo-control-height-touch-min));
   font-size: var(--uilo-font-size-14);
 }
 
