@@ -215,8 +215,8 @@ defineExpose({ root, input, focus, blur });
 }
 
 .u-radio--sm .u-radio__dot {
-  width: 14px;
-  height: 14px;
+  width: var(--uilo-size-14);
+  height: var(--uilo-size-14);
 }
 
 .u-radio--lg {
@@ -225,27 +225,27 @@ defineExpose({ root, input, focus, blur });
 }
 
 .u-radio--lg .u-radio__dot {
-  width: 20px;
-  height: 20px;
+  width: var(--uilo-size-20);
+  height: var(--uilo-size-20);
 }
 
 .u-radio__input {
   position: absolute;
-  width: 1px;
-  height: 1px;
+  width: var(--uilo-size-1);
+  height: var(--uilo-size-1);
   overflow: hidden;
   clip-path: inset(50%);
 }
 
 .u-radio__dot {
   --radio-accent: var(--uilo-color-action-primary);
-  --radio-ring: inset 0 0 0 4px var(--radio-accent);
+  --radio-ring: inset 0 0 0 var(--uilo-size-4) var(--radio-accent);
 
   display: inline-flex;
   flex-shrink: 0;
-  width: 16px;
-  height: 16px;
-  border: 1px solid var(--uilo-color-border-input);
+  width: var(--uilo-size-16);
+  height: var(--uilo-size-16);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-input);
   border-radius: var(--uilo-radius-full);
   background: var(--uilo-color-bg-surface);
   transition:
@@ -294,7 +294,7 @@ defineExpose({ root, input, focus, blur });
 .u-radio--button {
   justify-content: center;
   padding: 0 var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-input);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-input);
   border-radius: var(--uilo-radius-sm);
   background: var(--uilo-color-bg-surface);
   font-weight: var(--uilo-font-weight-medium);
