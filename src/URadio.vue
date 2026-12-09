@@ -253,11 +253,6 @@ defineExpose({ root, input, focus, blur });
     box-shadow var(--uilo-duration-fast) var(--uilo-ease-out);
 }
 
-.u-radio__input:focus-visible + .u-radio__dot {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-focus-ring-offset);
-}
-
 .u-radio:where(:not(.is-disabled, .is-readonly)):hover .u-radio__dot {
   border-color: var(--uilo-color-border-strong);
 }
@@ -334,10 +329,5 @@ defineExpose({ root, input, focus, blur });
   border-color: var(--uilo-color-border-default);
   background: var(--uilo-color-bg-subtle);
   color: var(--uilo-color-text-muted);
-}
-
-.u-radio--button:has(.u-radio__input:focus-visible) {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-focus-ring-offset);
 }
 </style>
