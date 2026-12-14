@@ -16,7 +16,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
-- 文档：[uilo.dev/zh-CN/components/radio](https://uilo.dev/zh-CN/components/radio)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/radio](https://uiloorg.github.io/kit/zh-CN/components/radio)
 
 ## 安装
 

@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-radio/blob/main/README.z
 
 A single radio option with controlled and uncontrolled state, readonly, required, sizes and button appearance.
 
-- Category：Form
-- Since：0.1.0
-- Repository：[UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
-- Documentation：[uilo.dev/components/radio](https://uilo.dev/components/radio)
+- Category: Form
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
+- Documentation: [uiloorg.github.io/kit/components/radio](https://uiloorg.github.io/kit/components/radio)
 
 ## Install
 
