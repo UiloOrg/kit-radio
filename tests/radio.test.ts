@@ -2,6 +2,7 @@ import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 
 import { URadio } from '../src';
+import URadioComponent from '../src/URadio.vue';
 
 describe('URadio', () => {
   it('受控选中态跟随 modelValue', () => {
@@ -86,5 +87,21 @@ describe('URadio', () => {
     vm.blur();
     expect(document.activeElement).not.toBe(wrapper.find('input').element);
     wrapper.unmount();
+  });
+
+  it('入口导出组件并暴露根元素与输入元素', () => {
+    const wrapper = mount(URadio, { props: { value: 'a', label: 'A' } });
+    expect(URadio).toBe(URadioComponent);
+    const vm = wrapper.vm as unknown as {
+      root: HTMLElement | null;
+      input: HTMLInputElement | null;
+    };
+    expect(vm.root).toBe(wrapper.element);
+    expect(vm.input).toBe(wrapper.find('input').element);
+  });
+
+  it('无标签且无默认插槽时不渲染标签区域', () => {
+    const wrapper = mount(URadio, { props: { value: 'a' } });
+    expect(wrapper.find('.u-radio__label').exists()).toBe(false);
   });
 });
