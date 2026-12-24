@@ -12,7 +12,6 @@
 单个单选项，支持受控与非受控、只读、必填、尺寸与按钮外观。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-radio](https://github.com/UiloOrg/kit-radio)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/radio](https://uiloorg.github.io/kit/zh-CN/components/radio)
 
